@@ -1,4 +1,3 @@
-If you have questions about using this APP , please contact us at eev7e7vz9z@groupbuff.com
-
-Contact: Jeremy M Guthrie , TEL:503-399-4456
+如果您在使用東華布藝的過程中有任何問題或者疑問，請發送電子郵件到 eev7e7vz9z@groupbuff.com，與我們取得聯系。我們及時給您反饋並提供技術支持。
+聯系擡頭: 東華布藝
 
